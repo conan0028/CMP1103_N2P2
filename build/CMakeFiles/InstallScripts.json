@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/conan/CLionProjects/streaming_with_gstreamer/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

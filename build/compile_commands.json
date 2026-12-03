@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/conan/CLionProjects/streaming_with_gstreamer/build",
+  "command": "/usr/bin/cc  -I/home/conan/CLionProjects/streaming_with_gstreamer -isystem /usr/include/gstreamer-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/sysprof-6 -g -std=c11 -Wall -Wextra -Wno-unused-parameter -pthread -o CMakeFiles/transmissor.dir/transmissor.c.o -c /home/conan/CLionProjects/streaming_with_gstreamer/transmissor.c",
+  "file": "/home/conan/CLionProjects/streaming_with_gstreamer/transmissor.c",
+  "output": "CMakeFiles/transmissor.dir/transmissor.c.o"
+},
+{
+  "directory": "/home/conan/CLionProjects/streaming_with_gstreamer/build",
+  "command": "/usr/bin/cc  -I/home/conan/CLionProjects/streaming_with_gstreamer -isystem /usr/include/gstreamer-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib64/glib-2.0/include -isystem /usr/include/sysprof-6 -g -std=c11 -Wall -Wextra -Wno-unused-parameter -pthread -o CMakeFiles/receptor.dir/receptor.c.o -c /home/conan/CLionProjects/streaming_with_gstreamer/receptor.c",
+  "file": "/home/conan/CLionProjects/streaming_with_gstreamer/receptor.c",
+  "output": "CMakeFiles/receptor.dir/receptor.c.o"
+}
+]

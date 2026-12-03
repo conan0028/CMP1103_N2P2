@@ -1,0 +1,4 @@
+/home/conan/CLionProjects/streaming_with_gstreamer/build/CMakeFiles/transmissor.dir
+/home/conan/CLionProjects/streaming_with_gstreamer/build/CMakeFiles/receptor.dir
+/home/conan/CLionProjects/streaming_with_gstreamer/build/CMakeFiles/edit_cache.dir
+/home/conan/CLionProjects/streaming_with_gstreamer/build/CMakeFiles/rebuild_cache.dir
